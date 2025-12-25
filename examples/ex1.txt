@@ -1,0 +1,18 @@
+string s1 = "Hello World";
+string s2 = "lo";
+char c;
+
+c = (char) s1[2];          // явное преобразование, операция []
+write(c);                  // вывод: 'l'
+
+string concat = s1 + "!!!"; // операция +
+write(concat);             // "Hello World!!!"
+
+string repeated = "abc" * 3; // операция *
+write(repeated);            // "abcabcabc"
+
+int len_div = length(s1) \ length(s2); // операция \
+write(len_div);             // 11 \ 2 = 5
+
+string removed = s1 - s2;   // операция - (удаление всех "lo")
+write(removed);             // "He World"
