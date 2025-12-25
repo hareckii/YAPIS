@@ -1,0 +1,17 @@
+string text = read();                    // ввод строки
+string pattern = "world";
+
+if (text > "abc") {                      // лексикографическое сравнение
+    int pos = find(text, pattern);       // функция поиска
+    if (pos != -1) {
+        string part = slice(text, 0, pos); // срез
+        write(part);
+    } else {
+        write("Not found");
+    }
+} else {
+    write("Text is small");
+}
+
+string replaced = replace(text, "a", "A"); // замена по шаблону
+write(replaced);

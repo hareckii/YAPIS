@@ -1,0 +1,7 @@
+string text = "a,b,c"
+int delim = 44;            // синтаксис OK
+
+string[] parts = split(text, delim   // синтаксическая: пропущена закрывающая скобка и ;
+write(parts[0]);
+
+int unknown = bad_var;     // семантическая: bad_var не объявлена (если дойдёт до семантики)

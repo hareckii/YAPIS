@@ -1,0 +1,6 @@
+string s = "hello";
+int n = 10;
+
+s = n;             // нельзя присвоить int в string
+n = length(s);     // это нормально (length возвращает int)
+write(s);

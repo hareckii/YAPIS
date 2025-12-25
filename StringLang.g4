@@ -11,7 +11,7 @@ procDeclaration
     ;
 
 template
-    : '<<' ID '>>'
+    : '<<' ID '>>'                    // <<T>>
     ;
 
 paramList
@@ -37,6 +37,7 @@ block
 statement
     : varDeclaration ';'
     | assignment ';'
+    | writeCall ';'
     | ifStatement
     | whileStatement
     | procCall ';'
@@ -51,6 +52,11 @@ varDeclaration
 // Присваивание
 assignment
     : expression '=' expression
+    ;
+
+// write
+writeCall
+    : 'write' '(' expression ')'
     ;
 
 // if (else обязателен)

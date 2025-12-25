@@ -1,0 +1,3 @@
+string s = "hello";
+write(x);          // x не объявлена
+write(s);

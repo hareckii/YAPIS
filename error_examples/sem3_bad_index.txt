@@ -1,0 +1,3 @@
+int num = 42;
+char c = num[0];   // нельзя индексировать int
+write(c);

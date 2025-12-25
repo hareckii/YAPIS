@@ -1,0 +1,16 @@
+proc splitAndUpper<<T>>(val s: string, val delim: T, res result: string[]) {
+    string[] parts = split(s, (string) delim);  
+    int i = 0;
+    while (i < length(parts)) {
+        result[i] = parts[i] + " (UP)";         
+        i = i + 1;
+    }
+}  // синтаксис OK
+
+string input = "one;two;three";
+string[] output[3];
+int bad_delim = 123;
+
+splitAndUpper(input, bad_delim, output  // синтаксическая: пропущена закрывающая скобка )
+
+unknown_call();            // семантическая: unknown_call не объявлена (если дойдёт)

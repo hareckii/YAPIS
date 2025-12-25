@@ -1,0 +1,4 @@
+string name = "test";
+string name = "again";
+
+write(name);

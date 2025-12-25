@@ -3,7 +3,7 @@ from antlr4 import *
 if "." in __name__:
     from .StringLangParser import StringLangParser
 else:
-    from realization.StringLangParser import StringLangParser
+    from StringLangParser import StringLangParser
 
 # This class defines a complete listener for a parse tree produced by StringLangParser.
 class StringLangListener(ParseTreeListener):
@@ -95,6 +95,15 @@ class StringLangListener(ParseTreeListener):
 
     # Exit a parse tree produced by StringLangParser#assignment.
     def exitAssignment(self, ctx:StringLangParser.AssignmentContext):
+        pass
+
+
+    # Enter a parse tree produced by StringLangParser#writeCall.
+    def enterWriteCall(self, ctx:StringLangParser.WriteCallContext):
+        pass
+
+    # Exit a parse tree produced by StringLangParser#writeCall.
+    def exitWriteCall(self, ctx:StringLangParser.WriteCallContext):
         pass
 
 
