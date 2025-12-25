@@ -1,0 +1,6 @@
+string x = "test";
+
+if (x == "test") {
+    write("ok");
+}
+write("end");

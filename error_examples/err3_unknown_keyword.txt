@@ -1,0 +1,4 @@
+string s = "hello";
+print(s);          // неизвестная функция print вместо write
+int n = 5 + ;      // неполное выражение
+write(s);
