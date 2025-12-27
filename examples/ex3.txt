@@ -7,18 +7,25 @@ proc splitAndUpper<<T>>(val s: string, val delim: T, res result: string[]) {
     }
 }
 
-string input = "one;two;three";
-string[] output[3];
+string input = "one;,two;,three";
+string[] output1[3];
+string[] output2[3];
 
 // Вызов 1: delim = char (выводится тип T = char)
-splitAndUpper(input, ';', output);  
+splitAndUpper(input, ';', output1);  
+
 
 int j = 0;
 while (j < 3) {
-    write(output[j]);               // "one (UP)", "two (UP)", "three (UP)"
+    write(output1[j]);      
     j = j + 1;
 }
 
-// Вызов 2: демонстрация другого возможного типа (для будущего тестирования)
-// string delim_str = ",";
-// splitAndUpper(input, delim_str, output);  // T = string
+// Вызов 2: демонстрация другого возможного типа (string)
+splitAndUpper(input, ",", output2);  // T = string
+
+j = 0;
+while (j < 3) {
+    write(output2[j]);
+    j = j + 1;
+}

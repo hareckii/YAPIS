@@ -1,4 +1,4 @@
-from realization.StringLangVisitor import StringLangVisitor
+from realization.StringLangBaseVisitor import StringLangBaseVisitor
 
 class Type:
     STRING = "string"
@@ -7,7 +7,7 @@ class Type:
     STRING_ARRAY = "string[]"
     UNKNOWN = "unknown"
 
-class SemanticVisitor(StringLangVisitor):
+class SemanticVisitor(StringLangBaseVisitor):
     def __init__(self):
         self.symbol_table = [{}]      # стек областей видимости (глобальная + локальные)
         self.proc_table = {}          # имя подпрограммы → информация (пока просто наличие + шаблон)

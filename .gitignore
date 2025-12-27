@@ -1,4 +1,4 @@
 .venv
 .antlr
 __pycache__
-*.jar
+antlr-4.13.2-complete.jar

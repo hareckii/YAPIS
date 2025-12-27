@@ -7,7 +7,7 @@ else:
 
 # This class defines a complete generic visitor for a parse tree produced by StringLangParser.
 
-class StringLangVisitor(ParseTreeVisitor):
+class StringLangBaseVisitor(ParseTreeVisitor):
 
     # Visit a parse tree produced by StringLangParser#program.
     def visitProgram(self, ctx:StringLangParser.ProgramContext):
